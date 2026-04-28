@@ -1,0 +1,1 @@
+What is Node? - A runtime environment for JavaScript. It's used to run and test JavaScript outside the browser.

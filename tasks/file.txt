@@ -1,0 +1,7 @@
+Create a form with post method, take input field type number, fetch the entered number, find the factorial of that number, send result on the server.
+
+
+Create a form with post method, take an input field with type file, fetch the entered fie name, duplicate teh file with name 'duplicate.txt', send the message 'file copied, chek your folder' on the server.
+
+
+Create a form with post method, take an input field with type file, fetch the file name, read the content, write the name 'file.txt' and show the content on the server. Use asynchronous file reading and writing and create server with express.
